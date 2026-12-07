@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-26T22:48:02.176Z",
+  "actualizado": "2026-12-07T15:06:17.681Z",
   "predicadores": [
     {
       "carpeta": "Jonathan Rodríguez",
@@ -11,6 +11,17 @@
       "portada": "portada.png",
       "cantidadAudios": 2,
       "fechaActualizacion": "2026-11-26T22:47:31.586Z"
+    },
+    {
+      "carpeta": "Jaime Capcha",
+      "nombreCompleto": "Jaime Capcha",
+      "lugarResidencia": "Peru-Tarma",
+      "cargo": "Pastor",
+      "anio": "2026",
+      "descripcion": "",
+      "portada": "portada.png",
+      "cantidadAudios": 1,
+      "fechaActualizacion": "2026-12-07T15:06:06.408Z"
     }
   ]
 }
