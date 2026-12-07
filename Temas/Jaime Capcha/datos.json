@@ -1,0 +1,19 @@
+{
+  "carpeta": "Jaime Capcha",
+  "tipo": "temas",
+  "nombreCompleto": "Jaime Capcha",
+  "lugarResidencia": "Peru-Tarma",
+  "cargo": "Pastor",
+  "anio": "2026",
+  "descripcion": "",
+  "portada": "portada.png",
+  "fechaActualizacion": "2026-12-07T15:06:06.408Z",
+  "temas": [
+    {
+      "numero": 1,
+      "titulo": "Reflexion",
+      "archivo": "Reflexion.mp3",
+      "duracion": "04:44"
+    }
+  ]
+}
